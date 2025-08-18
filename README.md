@@ -10,13 +10,14 @@ public static void main(String[] args) {
         int sum = 0;
         while (sum < 25) {
             int n = r.nextInt(11);
+            // con el if cheque si es par o imapr y de acuerdo a ello lo sumo en la variable sum
                 if (n % 2 == 0){
-                    System.out.println("El npumero es PAR");
+                    System.out.println("El número " + n + " es PAR");
                 } else{
-                    System.out.println("El número IMPAR");
+                    System.out.println("El número " + n + " es IMPAR");
                     sum += n;
                     }
             }      
             System.out.println("Suma final: " + sum);
             }
-}  
+}
