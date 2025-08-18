@@ -8,11 +8,10 @@ public class Desafio_3 {
 public static void main(String[] args) {
         Random r = new Random();
         int sum = 0;
-        while (sum <= 25) {
+        while (sum < 25) {
             int n = r.nextInt(11);
                 if (n % 2 == 0){
                     System.out.println("El npumero es PAR");
-                    sum += n;
                 } else{
                     System.out.println("El número IMPAR");
                     sum += n;
